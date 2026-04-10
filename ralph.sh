@@ -211,7 +211,6 @@ AGENTS
       rm "$target"
     fi
     ln -s "$(pwd)/ralph.sh" "$target"
-    chmod +x "$target"
     echo "${GREEN}✓${RESET} Installed ralph to ${BOLD}${target}${RESET}"
   fi
 }
