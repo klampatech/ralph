@@ -1,0 +1,8 @@
+ralph_version: "1.0"
+project_name: <project_name>
+pi_binary: pi
+pi_model: anthropic/claude-sonnet-4
+max_plan_loops: 100
+output_mode: normal
+hooks_enabled: true
+colors: true
